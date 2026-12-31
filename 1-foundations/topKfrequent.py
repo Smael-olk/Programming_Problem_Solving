@@ -3,6 +3,8 @@
 # Given an integer array nums and an integer k, return the k most frequent elements within the array.
 # The input may be unsorted. The answer is guaranteed to be unique.
 # output in any order.
+import heapq
+from collections import Counter
 
 
 def topKFrequent(nums: list[int], k: int) -> list[int]:
@@ -17,5 +19,8 @@ def topKFrequent(nums: list[int], k: int) -> list[int]:
     return [num for num, freq in sorted_items[:k]]
     
     
-    
+
+def topKFrequent(nums: list[int], k: int) -> list[int]:
+    counts = Counter(nums)
+    return heapq.nlargest(k, counts.keys(), key=counts.get)
         
