@@ -1,6 +1,6 @@
 # Foundations and Arrays/Strings/Hash Tables
 
-Goal: Build Big-O intuition, get familiar with the most basic container operations.
+Goal: Big-O intuition, get familiar with the most basic container operations.
 
 Core topics: arrays, strings, hash tables, basic recursion.
 
