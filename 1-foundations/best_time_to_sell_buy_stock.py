@@ -1,3 +1,5 @@
+# Sliding Window Technique
+# need to redo as the second idea is not that well understood
 
 # Given daily stock prices, find the maximum profit from one purchase and a sale on a later day.
 
@@ -32,3 +34,6 @@ def best_time(path: list[int]) -> list[int]:
     return [entry, exit, best_profit]
 
 print(best_time(AAPL)) ##this O(N)
+
+# it's kind of like two pointer, where one moves slowly the other moves fast, both forward.
+# you track the candidate buying day, and only update it when the there is day after it such that the profit is better than the current max_profit
