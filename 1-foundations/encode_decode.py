@@ -1,3 +1,6 @@
+# Array and Hashing
+
+
 # Design an algorithm to encode a list of strings to a string. The encoded string is then sent over the network and is decoded back to the original list of strings.
 
 # No encryption whatsoever
@@ -27,7 +30,7 @@ def encode(strs : list[str]) -> str:
     return "".join(res)
 
 def decode(s: str) -> list[str]:
-    res = 0
+    res = []
     i = 0
     while i< len(s):
         j=i
