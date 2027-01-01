@@ -45,12 +45,12 @@ def is_valid_op(board : list[list[int]]) -> int:
     squares = defaultdict(set)
     for r in range(9):
         for c in range(9):
-            if board[r][c] ==".":
+            curr = board[r][c]
+            if curr == ".":
                 continue
-            if (board[r][c] in rows[r] or board[r][c] in cols[c] or board[r][c] in squares[(r//3, c//3)]):
+            if (curr in rows[r] or curr in cols[c] or curr in squares[(r//3,c//3)]) :
                 return False
-
-            cols[c].add(board[r][c])
-            rows[r].add(board[r][c])
-            squares[(r//3, c//3)].add(cols[c].add(board[r][c]))
+            rows[r].add(curr)
+            cols[c].add(curr)
+            squares[(r//3,c//3)].add(curr)
     return True
